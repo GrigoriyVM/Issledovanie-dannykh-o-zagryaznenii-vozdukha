@@ -1,0 +1,10 @@
+site_id,environment_type,description,source_url
+ACTH,Rural Background,"located in an elevated rural environment, 1.5 kilometres north west of the A701 at Leadburn and 18 kilometres south of Edinburgh city centre.",https://uk-air.defra.gov.uk/networks/site-info?site_id=ACTH
+BUSH,Rural Background,The nearest road is a quiet rural road approximately 50 metres north of the station.,https://uk-air.defra.gov.uk/networks/site-info?site_id=BUSH
+DUMB,Urban Traffic,The surrounding area is open with mixed commercial/light industrial and residential areas. The monitoring station is located approximately 4.6 metres from the kerb.,https://uk-air.defra.gov.uk/networks/site-info?site_id=DUMB
+EDNS,Urban Traffic,The monitoring station is located approximately 1 metre from the kerb.,https://uk-air.defra.gov.uk/networks/site-info?site_id=EDNS
+ED3,Urban Background,The park is adjacent to a medical centre car park which is located in the south side of Edinburgh.,https://uk-air.defra.gov.uk/networks/site-info?site_id=ED3
+MY1,Urban Traffic,"The road is frequently congested. The surrounding area forms a street canyon and comprises of education buildings, tourist attractions, shops and housing.",https://uk-air.defra.gov.uk/networks/site-info?site_id=MY1
+PMTH,Urban Background,within the grounds of a primary school in a residential area of Hilsea.,https://uk-air.defra.gov.uk/networks/site-info?site_id=PMTH
+CHBO,Rural Background,"The monitoring station is located approximately 200m SE from the outskirts of Chilbolton Village, in arable farmland.",https://uk-air.defra.gov.uk/networks/site-info?site_id=CHBO
+BEL2,Urban Background,The surrounding area is built-up and comprises urban retail and business premises typically five-storeys high which create street canyons.,https://uk-air.defra.gov.uk/networks/site-info?site_id=BEL2
